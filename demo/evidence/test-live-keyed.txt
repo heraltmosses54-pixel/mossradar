@@ -1,0 +1,13 @@
+MossRadar test-live — mode: live (key set)
+  simple_price     live           BTC $60,323.62, ETH $1,669.59
+  listings         live           OK
+  quotes           live           OK
+  map              live           OK
+  global_metrics   live           OK
+  fear_greed       live           OK
+  cmc100           live           OK
+  cmc20            live           OK
+  altcoin_season   live           OK
+  trending         error          HTTP 403: Your API Key subscription plan doesn't support this endpoint.
+Credits used: 9
+9/10 endpoints live.

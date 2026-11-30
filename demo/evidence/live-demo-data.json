@@ -1,0 +1,295 @@
+{
+ "captured_at_wib": "2026-11-30T10:30:38.212320+07:00",
+ "source": "http://localhost:8000 (keyed MossRadar server, live mode)",
+ "status": {
+  "mode": "live",
+  "api_key_configured": true,
+  "credits_used_this_process": 37,
+  "endpoints": {
+   "simple_price": {
+    "endpoint": "simple_price",
+    "status": "live",
+    "detail": "BTC $60,229.61, ETH $1,667.02"
+   },
+   "listings": {
+    "endpoint": "listings",
+    "status": "live",
+    "detail": "OK"
+   },
+   "global_metrics": {
+    "endpoint": "global_metrics",
+    "status": "live",
+    "detail": "OK"
+   },
+   "fear_greed": {
+    "endpoint": "fear_greed",
+    "status": "live",
+    "detail": "OK"
+   },
+   "cmc100": {
+    "endpoint": "cmc100",
+    "status": "live",
+    "detail": "OK"
+   },
+   "altcoin_season": {
+    "endpoint": "altcoin_season",
+    "status": "live",
+    "detail": "OK"
+   },
+   "trending": {
+    "endpoint": "trending",
+    "status": "error",
+    "detail": "HTTP 403: Your API Key subscription plan doesn't support this endpoint."
+   }
+  },
+  "note": "Live mode: full CMC Pro API."
+ },
+ "scan": {
+  "mode": "live",
+  "spikes": [
+   {
+    "id": 34958,
+    "name": "Tagger",
+    "symbol": "TAG",
+    "cmc_rank": 192,
+    "price_usd": 0.0006024033007102099,
+    "market_cap_usd": 65303272.34270516,
+    "volume_24h_usd": 30001494.585840713,
+    "percent_change_24h": 15.03124066373,
+    "percent_change_7d": 32.242355413664,
+    "turnover": 0.459418,
+    "turnover_percentile": 0.965,
+    "score": 78.2,
+    "is_alert": true,
+    "explanation": "Tagger (TAG) is up 15.0% in 24h (+32.2% over 7 days) on turnover 9.7x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 78/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 40938,
+    "name": "Pons",
+    "symbol": "PONS",
+    "cmc_rank": 174,
+    "price_usd": 0.12011093068489655,
+    "market_cap_usd": 80185567.37348093,
+    "volume_24h_usd": 29886555.28256676,
+    "percent_change_24h": 17.028915664107,
+    "percent_change_7d": 25.921781860426,
+    "turnover": 0.372717,
+    "turnover_percentile": 0.96,
+    "score": 77.0,
+    "is_alert": true,
+    "explanation": "Pons (PONS) is up 17.0% in 24h (+25.9% over 7 days) on turnover 7.8x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 77/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 37070,
+    "name": "Impossible Cloud Network",
+    "symbol": "ICNT",
+    "cmc_rank": 168,
+    "price_usd": 0.3402084152177358,
+    "market_cap_usd": 86074814.18746403,
+    "volume_24h_usd": 21453752.413692232,
+    "percent_change_24h": 32.580276003976,
+    "percent_change_7d": -5.618661921243,
+    "turnover": 0.249245,
+    "turnover_percentile": 0.915,
+    "score": 72.4,
+    "is_alert": true,
+    "explanation": "Impossible Cloud Network (ICNT) is up 32.6% in 24h (-5.6% over 7 days) on turnover 5.2x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 72/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 3773,
+    "name": "Artificial Superintelligence Alliance",
+    "symbol": "FET",
+    "cmc_rank": 94,
+    "price_usd": 0.12567561991251774,
+    "market_cap_usd": 311679488.47426665,
+    "volume_24h_usd": 148994918.9226693,
+    "percent_change_24h": 2.252226237814,
+    "percent_change_7d": 17.418481891443,
+    "turnover": 0.478039,
+    "turnover_percentile": 0.97,
+    "score": 68.7,
+    "is_alert": false,
+    "explanation": "Artificial Superintelligence Alliance (FET) is up 2.3% in 24h (+17.4% over 7 days) on turnover 10.1x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 69/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 28752,
+    "name": "dogwifhat",
+    "symbol": "WIF",
+    "cmc_rank": 138,
+    "price_usd": 0.13841670724545646,
+    "market_cap_usd": 138255652.13459292,
+    "volume_24h_usd": 46233715.85877961,
+    "percent_change_24h": 2.420536997795,
+    "percent_change_7d": 14.412904155386,
+    "turnover": 0.334407,
+    "turnover_percentile": 0.955,
+    "score": 67.2,
+    "is_alert": false,
+    "explanation": "dogwifhat (WIF) is up 2.4% in 24h (+14.4% over 7 days) on turnover 7.0x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 67/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 29587,
+    "name": "Wormhole",
+    "symbol": "W",
+    "cmc_rank": 196,
+    "price_usd": 0.008892224189973008,
+    "market_cap_usd": 61105162.00288598,
+    "volume_24h_usd": 157026937.03765172,
+    "percent_change_24h": 2.245246155307,
+    "percent_change_7d": 5.972986113282,
+    "turnover": 2.569782,
+    "turnover_percentile": 0.995,
+    "score": 66.7,
+    "is_alert": false,
+    "explanation": "Wormhole (W) is up 2.2% in 24h (+6.0% over 7 days) on turnover 54.1x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 67/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 38868,
+    "name": "Sentient",
+    "symbol": "SENT",
+    "cmc_rank": 122,
+    "price_usd": 0.02451582408156643,
+    "market_cap_usd": 177442565.51737583,
+    "volume_24h_usd": 28036405.60316919,
+    "percent_change_24h": -0.968379976372,
+    "percent_change_7d": 23.656261775723,
+    "turnover": 0.158003,
+    "turnover_percentile": 0.87,
+    "score": 64.1,
+    "is_alert": false,
+    "explanation": "Sentient (SENT) is down 1.0% in 24h (+23.7% over 7 days) on turnover 3.3x the top-200 median. Spike score 64/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 7080,
+    "name": "Gala",
+    "symbol": "GALA",
+    "cmc_rank": 183,
+    "price_usd": 0.0013688222275592696,
+    "market_cap_usd": 70587015.3820919,
+    "volume_24h_usd": 20960698.134588633,
+    "percent_change_24h": 0.269037221445,
+    "percent_change_7d": 5.83456221593,
+    "turnover": 0.296948,
+    "turnover_percentile": 0.94,
+    "score": 63.1,
+    "is_alert": false,
+    "explanation": "Gala (GALA) is up 0.3% in 24h (+5.8% over 7 days) on turnover 6.3x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 63/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 24478,
+    "name": "Pepe",
+    "symbol": "PEPE",
+    "cmc_rank": 42,
+    "price_usd": 3.549833895983629e-06,
+    "market_cap_usd": 1468823089.8308,
+    "volume_24h_usd": 294839240.76965326,
+    "percent_change_24h": 5.191078334873,
+    "percent_change_7d": 4.33661476677,
+    "turnover": 0.200732,
+    "turnover_percentile": 0.895,
+    "score": 62.5,
+    "is_alert": false,
+    "explanation": "Pepe (PEPE) is up 5.2% in 24h (+4.3% over 7 days) on turnover 4.2x the top-200 median. Spike score 62/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 11840,
+    "name": "Optimism",
+    "symbol": "OP",
+    "cmc_rank": 127,
+    "price_usd": 0.0690175052943045,
+    "market_cap_usd": 158103306.0391672,
+    "volume_24h_usd": 51664900.95906063,
+    "percent_change_24h": 2.241889527942,
+    "percent_change_7d": -3.146111585897,
+    "turnover": 0.326779,
+    "turnover_percentile": 0.95,
+    "score": 61.8,
+    "is_alert": false,
+    "explanation": "Optimism (OP) is up 2.2% in 24h (-3.1% over 7 days) on turnover 6.9x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 62/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   }
+  ],
+  "alerts": [
+   {
+    "id": 34958,
+    "name": "Tagger",
+    "symbol": "TAG",
+    "cmc_rank": 192,
+    "price_usd": 0.0006024033007102099,
+    "market_cap_usd": 65303272.34270516,
+    "volume_24h_usd": 30001494.585840713,
+    "percent_change_24h": 15.03124066373,
+    "percent_change_7d": 32.242355413664,
+    "turnover": 0.459418,
+    "turnover_percentile": 0.965,
+    "score": 78.2,
+    "is_alert": true,
+    "explanation": "Tagger (TAG) is up 15.0% in 24h (+32.2% over 7 days) on turnover 9.7x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 78/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 40938,
+    "name": "Pons",
+    "symbol": "PONS",
+    "cmc_rank": 174,
+    "price_usd": 0.12011093068489655,
+    "market_cap_usd": 80185567.37348093,
+    "volume_24h_usd": 29886555.28256676,
+    "percent_change_24h": 17.028915664107,
+    "percent_change_7d": 25.921781860426,
+    "turnover": 0.372717,
+    "turnover_percentile": 0.96,
+    "score": 77.0,
+    "is_alert": true,
+    "explanation": "Pons (PONS) is up 17.0% in 24h (+25.9% over 7 days) on turnover 7.8x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 77/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   },
+   {
+    "id": 37070,
+    "name": "Impossible Cloud Network",
+    "symbol": "ICNT",
+    "cmc_rank": 168,
+    "price_usd": 0.3402084152177358,
+    "market_cap_usd": 86074814.18746403,
+    "volume_24h_usd": 21453752.413692232,
+    "percent_change_24h": 32.580276003976,
+    "percent_change_7d": -5.618661921243,
+    "turnover": 0.249245,
+    "turnover_percentile": 0.915,
+    "score": 72.4,
+    "is_alert": true,
+    "explanation": "Impossible Cloud Network (ICNT) is up 32.6% in 24h (-5.6% over 7 days) on turnover 5.2x the top-200 median \u2014 one of the strongest volume spikes in the top 200. Spike score 72/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.7%."
+   }
+  ],
+  "mood": {
+   "mode": "live",
+   "total_market_cap_usd": 2066595907224.668,
+   "btc_dominance": 58.73321599379,
+   "eth_dominance": 9.881198816098,
+   "fear_greed_value": 10,
+   "fear_greed_label": "Extreme fear",
+   "cmc100_change_24h": 1.91,
+   "cmc20_change_24h": 1.68,
+   "altcoin_season_index": 59,
+   "trending": [],
+   "note": null
+  },
+  "baseline": "no prior snapshot \u2014 volume vs yesterday unavailable",
+  "credits_used": 19
+ },
+ "mood": {
+  "mode": "live",
+  "total_market_cap_usd": 2065215564293.0894,
+  "btc_dominance": 58.724169798206,
+  "eth_dominance": 9.880710892128,
+  "fear_greed_value": 10,
+  "fear_greed_label": "Extreme fear",
+  "cmc100_change_24h": 1.91,
+  "cmc20_change_24h": 1.59,
+  "altcoin_season_index": 59,
+  "trending": [],
+  "note": null
+ },
+ "price": {
+  "mode": "live",
+  "BTC": 60229.60875971492,
+  "ETH": 1667.0230786368752
+ }
+}
