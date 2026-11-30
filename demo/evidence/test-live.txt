@@ -1,0 +1,13 @@
+MossRadar test-live — mode: limited (key NOT set)
+  simple_price     live           BTC $60,439.18, ETH $1,674.73
+  listings         live           OK (keyless)
+  quotes           key-required   HTTP 403: An API Key is required for this call.
+  map              error          HTTP 500: INTERNAL_SERVER_ERROR
+  global_metrics   error          HTTP 500: INTERNAL_SERVER_ERROR
+  fear_greed       live           OK (keyless)
+  cmc100           live           OK (keyless)
+  cmc20            live           OK (keyless)
+  altcoin_season   live           OK (keyless)
+  trending         key-required   HTTP 403: An API Key is required for this call.
+Credits used: 0
+6/10 endpoints live.

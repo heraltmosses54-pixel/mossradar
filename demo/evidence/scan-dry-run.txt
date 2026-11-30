@@ -1,0 +1,260 @@
+MossRadar scan — mode: limited
+LIMITED MODE: no CMC_API_KEY. Only the keyless simple/price endpoint is live; the spike screener needs a key.
+{
+  "mode": "limited",
+  "spikes": [
+    {
+      "id": 40938,
+      "name": "Pons",
+      "symbol": "PONS",
+      "cmc_rank": 174,
+      "price_usd": 0.12273043590249944,
+      "market_cap_usd": 81934338.37137058,
+      "volume_24h_usd": 29639949.96071846,
+      "percent_change_24h": 20.252112938792,
+      "percent_change_7d": 29.743218925499,
+      "turnover": 0.361752,
+      "turnover_percentile": 0.96,
+      "score": 79.5,
+      "is_alert": true,
+      "explanation": "Pons (PONS) is up 20.3% in 24h (+29.7% over 7 days) on turnover 7.6x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 80/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 34958,
+      "name": "Tagger",
+      "symbol": "TAG",
+      "cmc_rank": 192,
+      "price_usd": 0.0005990543117281887,
+      "market_cap_usd": 64940226.62348714,
+      "volume_24h_usd": 29912831.45744089,
+      "percent_change_24h": 15.588590499942,
+      "percent_change_7d": 33.391901894012,
+      "turnover": 0.460621,
+      "turnover_percentile": 0.965,
+      "score": 78.8,
+      "is_alert": true,
+      "explanation": "Tagger (TAG) is up 15.6% in 24h (+33.4% over 7 days) on turnover 9.7x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 79/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 37070,
+      "name": "Impossible Cloud Network",
+      "symbol": "ICNT",
+      "cmc_rank": 167,
+      "price_usd": 0.34306647731054724,
+      "market_cap_usd": 86797921.41400789,
+      "volume_24h_usd": 21363268.350755796,
+      "percent_change_24h": 33.188384826014,
+      "percent_change_7d": -4.731724174923,
+      "turnover": 0.246126,
+      "turnover_percentile": 0.915,
+      "score": 72.9,
+      "is_alert": true,
+      "explanation": "Impossible Cloud Network (ICNT) is up 33.2% in 24h (-4.7% over 7 days) on turnover 5.2x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 73/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 3773,
+      "name": "Artificial Superintelligence Alliance",
+      "symbol": "FET",
+      "cmc_rank": 94,
+      "price_usd": 0.1252899057142784,
+      "market_cap_usd": 310722905.1362399,
+      "volume_24h_usd": 148849484.77530846,
+      "percent_change_24h": 1.965700047334,
+      "percent_change_7d": 18.755652868093,
+      "turnover": 0.479043,
+      "turnover_percentile": 0.97,
+      "score": 69.0,
+      "is_alert": false,
+      "explanation": "Artificial Superintelligence Alliance (FET) is up 2.0% in 24h (+18.8% over 7 days) on turnover 10.1x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 69/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 28752,
+      "name": "dogwifhat",
+      "symbol": "WIF",
+      "cmc_rank": 138,
+      "price_usd": 0.1383533970108934,
+      "market_cap_usd": 138192415.56481388,
+      "volume_24h_usd": 46155136.20125816,
+      "percent_change_24h": 2.593120377412,
+      "percent_change_7d": 15.615614160079,
+      "turnover": 0.333992,
+      "turnover_percentile": 0.955,
+      "score": 67.6,
+      "is_alert": false,
+      "explanation": "dogwifhat (WIF) is up 2.6% in 24h (+15.6% over 7 days) on turnover 7.0x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 68/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 29587,
+      "name": "Wormhole",
+      "symbol": "W",
+      "cmc_rank": 196,
+      "price_usd": 0.008892347601226001,
+      "market_cap_usd": 61106010.05444721,
+      "volume_24h_usd": 155255228.81141058,
+      "percent_change_24h": 2.358061728456,
+      "percent_change_7d": 6.003567031463,
+      "turnover": 2.540752,
+      "turnover_percentile": 0.995,
+      "score": 66.8,
+      "is_alert": false,
+      "explanation": "Wormhole (W) is up 2.4% in 24h (+6.0% over 7 days) on turnover 53.6x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 67/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 38868,
+      "name": "Sentient",
+      "symbol": "SENT",
+      "cmc_rank": 122,
+      "price_usd": 0.02461851718345374,
+      "market_cap_usd": 178185845.75136653,
+      "volume_24h_usd": 28214479.23600618,
+      "percent_change_24h": -1.512194748103,
+      "percent_change_7d": 25.112566747486,
+      "turnover": 0.158343,
+      "turnover_percentile": 0.87,
+      "score": 64.3,
+      "is_alert": false,
+      "explanation": "Sentient (SENT) is down 1.5% in 24h (+25.1% over 7 days) on turnover 3.3x the top-200 median. Spike score 64/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 7080,
+      "name": "Gala",
+      "symbol": "GALA",
+      "cmc_rank": 183,
+      "price_usd": 0.0013641400512748605,
+      "market_cap_usd": 70345566.32624157,
+      "volume_24h_usd": 20866278.603718106,
+      "percent_change_24h": -0.082454788033,
+      "percent_change_7d": 6.68792422,
+      "turnover": 0.296625,
+      "turnover_percentile": 0.94,
+      "score": 63.2,
+      "is_alert": false,
+      "explanation": "Gala (GALA) is down 0.1% in 24h (+6.7% over 7 days) on turnover 6.3x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 63/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 24478,
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "cmc_rank": 42,
+      "price_usd": 3.55420952517665e-06,
+      "market_cap_usd": 1470633604.1758568,
+      "volume_24h_usd": 293939297.5367655,
+      "percent_change_24h": 5.304354291798,
+      "percent_change_7d": 5.717637980735,
+      "turnover": 0.199873,
+      "turnover_percentile": 0.895,
+      "score": 62.9,
+      "is_alert": false,
+      "explanation": "Pepe (PEPE) is up 5.3% in 24h (+5.7% over 7 days) on turnover 4.2x the top-200 median. Spike score 63/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 13502,
+      "name": "Worldcoin",
+      "symbol": "WLD",
+      "cmc_rank": 57,
+      "price_usd": 0.2442399262952343,
+      "market_cap_usd": 930091880.2234262,
+      "volume_24h_usd": 206630871.5255049,
+      "percent_change_24h": 2.187072642628,
+      "percent_change_7d": 4.654797986029,
+      "turnover": 0.222162,
+      "turnover_percentile": 0.91,
+      "score": 62.1,
+      "is_alert": false,
+      "explanation": "Worldcoin (WLD) is up 2.2% in 24h (+4.7% over 7 days) on turnover 4.7x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 62/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    }
+  ],
+  "alerts": [
+    {
+      "id": 40938,
+      "name": "Pons",
+      "symbol": "PONS",
+      "cmc_rank": 174,
+      "price_usd": 0.12273043590249944,
+      "market_cap_usd": 81934338.37137058,
+      "volume_24h_usd": 29639949.96071846,
+      "percent_change_24h": 20.252112938792,
+      "percent_change_7d": 29.743218925499,
+      "turnover": 0.361752,
+      "turnover_percentile": 0.96,
+      "score": 79.5,
+      "is_alert": true,
+      "explanation": "Pons (PONS) is up 20.3% in 24h (+29.7% over 7 days) on turnover 7.6x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 80/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 34958,
+      "name": "Tagger",
+      "symbol": "TAG",
+      "cmc_rank": 192,
+      "price_usd": 0.0005990543117281887,
+      "market_cap_usd": 64940226.62348714,
+      "volume_24h_usd": 29912831.45744089,
+      "percent_change_24h": 15.588590499942,
+      "percent_change_7d": 33.391901894012,
+      "turnover": 0.460621,
+      "turnover_percentile": 0.965,
+      "score": 78.8,
+      "is_alert": true,
+      "explanation": "Tagger (TAG) is up 15.6% in 24h (+33.4% over 7 days) on turnover 9.7x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 79/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    },
+    {
+      "id": 37070,
+      "name": "Impossible Cloud Network",
+      "symbol": "ICNT",
+      "cmc_rank": 167,
+      "price_usd": 0.34306647731054724,
+      "market_cap_usd": 86797921.41400789,
+      "volume_24h_usd": 21363268.350755796,
+      "percent_change_24h": 33.188384826014,
+      "percent_change_7d": -4.731724174923,
+      "turnover": 0.246126,
+      "turnover_percentile": 0.915,
+      "score": 72.9,
+      "is_alert": true,
+      "explanation": "Impossible Cloud Network (ICNT) is up 33.2% in 24h (-4.7% over 7 days) on turnover 5.2x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 73/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+    }
+  ],
+  "mood": {
+    "mode": "limited",
+    "total_market_cap_usd": 2068120570063.757,
+    "btc_dominance": 58.766322881122,
+    "eth_dominance": 9.893401191806,
+    "fear_greed_value": 10,
+    "fear_greed_label": "Extreme fear",
+    "cmc100_change_24h": 1.66,
+    "cmc20_change_24h": 1.74,
+    "altcoin_season_index": 59,
+    "trending": [],
+    "note": null
+  },
+  "baseline": "no prior snapshot — volume vs yesterday unavailable",
+  "credits_used": 0
+}
+
+Top 10 spikes (credits used: 0):
+    PONS  score  79.5  +20.3% 24h 🚨 ALERT
+         Pons (PONS) is up 20.3% in 24h (+29.7% over 7 days) on turnover 7.6x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 80/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.
+     TAG  score  78.8  +15.6% 24h 🚨 ALERT
+         Tagger (TAG) is up 15.6% in 24h (+33.4% over 7 days) on turnover 9.7x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 79/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.
+    ICNT  score  72.9  +33.2% 24h 🚨 ALERT
+         Impossible Cloud Network (ICNT) is up 33.2% in 24h (-4.7% over 7 days) on turnover 5.2x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 73/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.
+     FET  score  69.0  +2.0% 24h
+         Artificial Superintelligence Alliance (FET) is up 2.0% in 24h (+18.8% over 7 days) on turnover 10.1x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 69/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.
+     WIF  score  67.6  +2.6% 24h
+         dogwifhat (WIF) is up 2.6% in 24h (+15.6% over 7 days) on turnover 7.0x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 68/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.
+       W  score  66.8  +2.4% 24h
+         Wormhole (W) is up 2.4% in 24h (+6.0% over 7 days) on turnover 53.6x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 67/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.
+    SENT  score  64.3  -1.5% 24h
+         Sentient (SENT) is down 1.5% in 24h (+25.1% over 7 days) on turnover 3.3x the top-200 median. Spike score 64/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.
+    GALA  score  63.2  -0.1% 24h
+         Gala (GALA) is down 0.1% in 24h (+6.7% over 7 days) on turnover 6.3x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 63/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.
+    PEPE  score  62.9  +5.3% 24h
+         Pepe (PEPE) is up 5.3% in 24h (+5.7% over 7 days) on turnover 4.2x the top-200 median. Spike score 63/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.
+     WLD  score  62.1  +2.2% 24h
+         Worldcoin (WLD) is up 2.2% in 24h (+4.7% over 7 days) on turnover 4.7x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 62/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.
+--- Telegram payload (dry-run, NOT sent) ---
+{
+  "chat_id": "<not set>",
+  "text": "🚨 MossRadar spike alert\nPONS: score 80/100, +20.3% in 24h, $0.1227\nPons (PONS) is up 20.3% in 24h (+29.7% over 7 days) on turnover 7.6x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 80/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.\nTAG: score 79/100, +15.6% in 24h, $0.0006\nTagger (TAG) is up 15.6% in 24h (+33.4% over 7 days) on turnover 9.7x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 79/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%.\nICNT: score 73/100, +33.2% in 24h, $0.3431\nImpossible Cloud Network (ICNT) is up 33.2% in 24h (-4.7% over 7 days) on turnover 5.2x the top-200 median — one of the strongest volume spikes in the top 200. Spike score 73/100. Context: the Altcoin Season index is 59 (neutral); BTC dominance is 58.8%."
+}
+Credits used: 0
