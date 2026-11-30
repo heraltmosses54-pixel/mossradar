@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #0f172a; color: #e2e8f0; line-height: 1.5; }
+header { padding: 1.25rem 1rem 0.5rem; max-width: 720px; margin: 0 auto; }
+h1 { margin: 0; font-size: 1.8rem; }
+.tagline { color: #94a3b8; margin: 0.25rem 0 0.75rem; }
+.badge { display: inline-block; padding: 0.3rem 0.75rem; border-radius: 999px;
+  font-weight: 600; font-size: 0.85rem; background: #334155; }
+.badge.live { background: #166534; color: #dcfce7; }
+.badge.limited { background: #92400e; color: #fef3c7; }
+main { max-width: 720px; margin: 0 auto; padding: 0.5rem 1rem 2rem; }
+.card { background: #1e293b; border: 1px solid #334155; border-radius: 12px;
+  padding: 1rem; margin: 0.75rem 0; }
+h2 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+.hint { font-size: 0.8rem; color: #94a3b8; font-weight: 400; }
+.note { color: #94a3b8; font-size: 0.9rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.5rem; }
+.metric { background: #0f172a; border-radius: 8px; padding: 0.6rem; }
+.metric .label { font-size: 0.8rem; color: #94a3b8; }
+.metric .value { font-size: 1.15rem; font-weight: 700; }
+.spike { border-top: 1px solid #334155; padding: 0.75rem 0; }
+.spike:first-child { border-top: none; }
+.spike .head { display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
+.spike .sym { font-weight: 700; font-size: 1.05rem; }
+.spike .score { font-weight: 700; color: #fbbf24; }
+.spike .alert { color: #f87171; font-weight: 700; }
+.spike .why { margin: 0.35rem 0 0; color: #cbd5e1; }
+.spike .nums { color: #94a3b8; font-size: 0.85rem; }
+button { background: #2563eb; color: #fff; border: none; border-radius: 8px;
+  padding: 0.6rem 1.2rem; font-size: 1rem; cursor: pointer; margin-top: 0.5rem; }
+button:hover { background: #1d4ed8; }
+.formula { font-size: 0.95rem; }

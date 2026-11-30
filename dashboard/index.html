@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MossRadar — what's moving and why</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>📡 MossRadar</h1>
+  <p class="tagline">What's moving and why, in plain language. Live CoinMarketCap data.</p>
+  <p id="badge" class="badge">Checking…</p>
+</header>
+<main>
+  <section id="prices" class="card">
+    <h2>Live prices <span class="hint">(keyless endpoint — always live)</span></h2>
+    <p id="price-line">Loading…</p>
+  </section>
+
+  <section id="mood" class="card">
+    <h2>Market mood</h2>
+    <div id="mood-grid" class="grid">Loading…</div>
+    <p id="mood-note" class="note"></p>
+  </section>
+
+  <section id="spikes" class="card">
+    <h2>Top spikes <span class="hint">(top 200 by market cap)</span></h2>
+    <p id="scan-note" class="note"></p>
+    <div id="spike-list">Loading…</div>
+    <button id="refresh" type="button">Refresh scan</button>
+  </section>
+
+  <section class="card formula">
+    <h2>How the spike score works</h2>
+    <p>Score 0–100 = <strong>50 × turnover percentile</strong> across the top 200
+    + <strong>30 × normalised 24h change</strong> + <strong>20 × normalised 7d change</strong>.
+    Turnover = 24h volume ÷ market cap. A coin is an <strong>alert</strong> at score ≥ 70
+    and +5% in 24h. Explanations come from the numbers only — if no catalyst is
+    visible in market data, MossRadar says so.</p>
+    <p class="note">Data: CoinMarketCap API. Built for the Build with CMC API Hackathon, Round 2 — AI Agents &amp; Automation track.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
